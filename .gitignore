@@ -1,0 +1,33 @@
+# Secrets & local credential files (NEVER commit these)
+.env
+.env.*
+!.env.example
+cortex.txt
+
+# Local design / build guide documents
+*.docx
+
+# Local video studio & agent tooling
+cortex-demo-video/
+.agents/
+skills-lock.json
+.github/modernize/
+.playwright-mcp/
+
+# Java / Maven
+cortex-backend/target/
+cortex-backend/.mvn/wrapper/maven-wrapper.jar
+*.class
+*.log
+
+# Node / React
+cortex-frontend/node_modules/
+cortex-frontend/dist/
+cortex-frontend/.vite/
+
+# IDEs & OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
